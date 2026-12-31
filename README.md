@@ -1,0 +1,2 @@
+# WORDFREQUENCY-COUNTER-APPLICATION-USING-JAVA-COLLECTION-FRAMEWORK
+The Word Frequency Counter Application Using Java Collection Framework is a Java-based application developed to analyze text and count the number of times each word appears in a given paragraph or document. The main objective of this project is to provide a simple and efficient way to identify frequently used words and organize textual inform
